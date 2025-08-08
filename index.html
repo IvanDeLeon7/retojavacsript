@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta de tareas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>Alta de tareas Indelpro</header>
+    <div class="top-bar">
+        <button class="button button--agregar" id="button--agregar">Agregar tarea</button>
+    </div>
+    <div class="top-bar">
+        <label>Filtrar por secciones</label>
+    </div>
+    <div class="top-bar">
+        <button class="button button--filtrar" id="button--soporte-ti">Soporte y TI</button>
+        <button class="button button--filtrar" id="button--desarrollo">Desarrollo</button>
+        <button class="button button--filtrar" id="button--recursos-humanos">Recursos Humanos</button>
+        <button class="button button--filtrar" id="button--administracion">Administración</button>
+        <button class="button button--filtrar" id="button--finanzas">Finanzas</button>
+        <button class="button button--deshacer" id="deshacer">Deshacer Filtros</button>
+    </div>
+    <div class="container">
+        <ul class="ul">
+            <li class="li">
+                <span class="listado"></span>
+                <div class="li-botones">
+                    <button class="button button--detalles" id ="btn--detalles">Detalles</button>
+                    <button class="button button--eliminar" id="btn--eliminar">Eliminar</button>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div class="modal1 hidden" id="modal1">
+        <label for="title" class="titulo-label"><b>Titulo de la tarea:</b></label>
+        <br>
+        <input type="text" id="titulotarea" name="title" placeholder="Escribe el título de la tarea" title="Título de la tarea">
+        <br><br>
+        <label for="Seccion" class="Seccion" ><b>Seccion de la actividad:</b></label>
+        <br>
+        <input type="text" id="Seccion" list="opciones">
+        <datalist id="opciones">
+            <option value="Soporte y TI">Soporte y TI</option>
+            <option value="Desarrollo">Desarrollo</option>
+            <option value="Recursos Humanos">Recursos Humanos</option>
+            <option value="Administración">Administración</option>
+            <option value="Finanzas">Finanzas</option>
+        </datalist>
+        <br>
+        <br>
+        <label for="descripcion"><b>Descripcion de la tarea:</b></label>
+        <textarea id="descripcion" name="description"></textarea>
+        <br><br>
+        <button class="button button--agregar" id="btn--agregar">Agregar tarea</button>
+        <button class="button button--cancelar" id="btn--cancelar">Cancelar</button>
+
+    </div>
+
+    <div class="modal2 hidden" id="modal2">
+        <h2>Detalles de la tarea</h2>
+        <b>Titulo de la tarea:</b><br>
+        <p id="detalle-titulo"></p>
+        <b>Descripcion de la tarea:</b><br>
+        <p id="detalle-descripcion"></p>
+        <b>Seccion de la tarea:</b><br>
+        <p id="detalle-seccion"></p>
+        <button class="button button--cancelar" id="btn--cerrar-detalles">Cerrar</button>
+    </div>
+
+
+    <div class="overlay hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
